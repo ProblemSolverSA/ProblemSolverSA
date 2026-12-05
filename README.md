@@ -85,3 +85,11 @@ Aspiring to explore the frontiers of Computer Science, particularly AI, mathemat
 <p align="center">
   <i>Curiosity, rigorous reasoning, and the pursuit of understanding.</i>
 </p>
+
+<p align="center">
+  <a href="https://www.google.com/search?q=Shivam+Awasthi+100%25+details">
+    <strong>More about me →</strong>
+  </a>
+  <br/>
+  My journey, achievements and academic milestones.
+</p>
