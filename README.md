@@ -6,7 +6,7 @@
 
 
 
-<u>Languages & Technologies : <\u>
+<u>Languages & Technologies : </u>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -27,7 +27,7 @@
 
 
 
-<u> Areas of Interest : <\u>
+<u> Areas of Interest : </u>
 
 <table>
   <tr>
@@ -53,7 +53,7 @@
 
 
 
-<u> My Approach : <\u>
+<u> My Approach : </u>
 
 I believe programming and mathematics are not merely about learning established techniques, but about understanding how and why they work.
 
@@ -64,7 +64,7 @@ I enjoy investigating the ideas behind computational problems and exploring alte
 
 
 
-<u> Currently Exploring : <\u>
+<u> Currently Exploring : </u>
 
 <details open>
 <summary><strong>What I'm working on and learning</strong></summary>
@@ -76,7 +76,7 @@ I enjoy investigating the ideas behind computational problems and exploring alte
 
 </details>
 
-<u> Long-Term Interests : <\u>
+<u> Long-Term Interests : </u>
 
 Aspiring to explore the frontiers of Computer Science, particularly AI, mathematical computing and research.
 
